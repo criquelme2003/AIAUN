@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/carlos/proyectos/AIAUN/build",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DCCCL_DISABLE_PDL -DCUB_DISABLE_NAMESPACE_MAGIC -DCUB_IGNORE_NAMESPACE_MAGIC_ERROR -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_CUDA -DTHRUST_DISABLE_ABI_NAMESPACE -DTHRUST_HOST_SYSTEM=THRUST_HOST_SYSTEM_CPP -DTHRUST_IGNORE_ABI_NAMESPACE_ERROR --options-file CMakeFiles/main.dir/includes_CUDA.rsp -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" -Xcompiler=-fPIE -x cu -c /home/carlos/proyectos/AIAUN/main.cu -o CMakeFiles/main.dir/main.cu.o",
+  "file": "/home/carlos/proyectos/AIAUN/main.cu",
+  "output": "CMakeFiles/main.dir/main.cu.o"
+}
+]

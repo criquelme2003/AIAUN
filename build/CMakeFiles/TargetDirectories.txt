@@ -1,0 +1,3 @@
+/home/carlos/proyectos/AIAUN/build/CMakeFiles/main.dir
+/home/carlos/proyectos/AIAUN/build/CMakeFiles/edit_cache.dir
+/home/carlos/proyectos/AIAUN/build/CMakeFiles/rebuild_cache.dir

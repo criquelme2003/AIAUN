@@ -1,0 +1,1 @@
+-I/home/carlos/proyectos/AIAUN/operators -I/home/carlos/miniconda3/envs/rmm/include/rapids -isystem /home/carlos/miniconda3/envs/rmm/include -isystem "/usr/local/cuda/targets/x86_64-linux/include" -isystem "/usr/local/cuda/targets/x86_64-linux/include/cccl"
